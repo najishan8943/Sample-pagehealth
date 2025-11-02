@@ -1,0 +1,102 @@
+body{
+    padding: 0%;
+    margin: 0%;
+}
+
+.main{
+    width: 100%;
+    height: 100vh;
+    background:linear-gradient(rgb(237, 158, 158),white);
+}
+.sub{
+    width: 100%;
+}
+
+.sub h3{
+    font-size: 30px;
+    padding: 40px 5%;
+    color: black;
+}
+
+.sub p{
+    font-size: 25px;
+    padding: 45px 5%;
+}
+
+.table{
+    width: 900px;
+    height: 150px;
+    align-items: center;
+    margin: 70px;
+}
+caption{
+  font-size: 28px; 
+  text-align: left;
+}
+
+tr{
+  text-align: left;
+  
+}
+
+table,th,tr,td{
+    border: 2px solid black;
+    border-collapse: collapse;
+    padding: 5px;
+}
+td:nth-child(1){
+    font-weight: bold;
+}
+
+.table-para {
+  font-size: xx-small;
+  text-align: left;   
+  color: rgb(34, 33, 33);
+  margin:0;         
+}
+
+
+/*toddler section----*/
+
+.toddler{
+    width: 100%;
+}
+
+h3{
+    font-size: 30px;
+    color: darkorchid;
+    margin: 45px;
+}
+.toddler-data {
+  display: flex;
+  justify-content: space-around;
+  text-align: center;
+  margin: 40px 0;
+}
+
+.toddler-data p{
+    font-size: 25px;
+    margin: 45px;
+}
+
+.one h4 {
+  font-size: 30px;
+  color: rgb(131, 20, 186);
+  margin: 10px 0;   /* small top & bottom space */
+  text-align: center; /* or left, depending on your layout */
+}
+
+.one p {
+  font-size: 20px;
+  font-family: Arial, sans-serif; /* Impact is too bold for body text */
+  margin-top: 5px; /* small gap between heading & paragraph */
+  text-align: center; /* match alignment */
+}
+
+
+.pic h4{
+    font-size: 40px;
+    color: darkorchid;
+    float: right;
+    margin-right: 120px;
+}

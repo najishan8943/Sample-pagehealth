@@ -1,0 +1,152 @@
+body{
+    padding: 0%;
+    margin: 0%;
+}
+
+.main{
+    width: 100%;
+    height: 100vh;
+    background-image: url(https://cdn.pixabay.com/photo/2020/04/11/15/42/doctor-5030922_1280.jpg);
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+    justify-content: center;
+    text-align: center;
+}
+
+h3{
+    font-size: 45px;
+    padding-top: 150px;
+    color: rgb(161, 14, 14);
+}
+
+p{
+    font-size: 28px;
+    color: rgb(169, 16, 85);
+
+}
+
+button{
+    background-color: bisque;
+    border: none;
+    padding: 10px;
+    border-radius: 45px;
+    margin:10px 3%;
+}
+button a{
+    text-decoration: none; 
+    color: brown;  
+}
+
+button:hover{
+    background-color: whitesmoke;
+    opacity: 0.5;
+    cursor: pointer;
+}
+
+
+/*health section.....*/
+.health{
+   width: 100%;
+  justify-content: right;
+}
+
+.health h3{
+    margin: 30px;
+}
+
+.article {
+    display: flex;           /* image + text horizontally */
+    align-items: flex-start; /* align image top with text top */
+    gap: 20px;               /* space between image and text */
+}
+
+.text-content {
+    display: flex;
+    flex-direction: column;  /* stack heading and paragraph vertically */
+}
+
+.image {
+    width: 450px;
+    height: 350px;   
+    margin: 30px;
+}
+
+h4 {
+    font-size: 30px;
+    line-height: 1.6;
+    color: black;
+    margin: 0 0 10px 0;  /* remove top margin, add bottom margin */
+}
+
+h4:hover {
+    color: brown;
+    cursor: pointer;
+}
+
+.para-next {
+    font-size: 20px;
+    line-height: 1.5;
+    color: black;
+    font-family:'Times New Roman', Times, serif;
+    margin: 0;  /* paragraph directly below heading */
+}
+
+
+/* footer section */
+footer {
+  background-color: #597ee3;
+  color: white;
+  padding: 40px 10%;
+  font-family:sans-serif;
+}
+
+.footer-container {
+  display: flex;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 20px;
+}
+
+/* .footer-about, .footer-links, .footer-contact {
+  flex: 1 1 250px;
+}   */
+.footer-about p{
+    color: white;
+    font-family:Verdana, Geneva, Tahoma, sans-serif;
+}
+.footer-contact{
+    color: white;
+}
+.footer-links ul {
+  list-style: none;
+  padding: 0;
+}
+
+.footer-links li {
+  margin: 8px 0;
+}
+
+.footer-links a {
+  color: white;
+  text-decoration: none;
+}
+
+.footer-links a:hover {
+  text-decoration: underline;
+}
+
+.footer-contact .social-icons a {
+  margin-right: 10px;
+  color: white;
+  font-size: 38px;
+  text-decoration: none;
+}
+
+.footer-bottom {
+  text-align: center;
+  margin-top: 20px;
+  border-top: 1px solid rgba(255,255,255,0.3);
+  padding-top: 10px;
+  font-size: 0.9rem;
+} 

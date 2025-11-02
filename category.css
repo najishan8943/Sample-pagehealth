@@ -1,0 +1,74 @@
+body{
+    padding: 0%;
+    margin: 0%;
+}
+
+.main{
+    width: 100%;
+    height: 700px;
+    display: grid;
+}
+
+.sub{
+    width: 100%;
+    height: 100vh;
+    height: auto;
+    border: 1px solid black;
+    font-size: 20px;
+    text-align: center;
+    padding: 50px 5%;
+    color: rgb(130, 4, 98);
+    justify-content:space-between;
+}
+
+.sub:hover{
+   cursor: pointer;
+}
+.item1{
+    grid-row: 1;
+    grid-column:1;
+    background-image: url(https://cdn.pixabay.com/photo/2017/06/18/18/39/baby-2416718_1280.jpg);
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+}
+.item2{
+    grid-row: 1;
+    grid-column:2;
+    background-image: url(https://cdn.pixabay.com/photo/2017/01/20/15/06/oranges-1995056_1280.jpg);
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+}
+.item3{
+    grid-row: 1;
+    grid-column:3;
+    background-image: url(https://cdn.pixabay.com/photo/2021/10/19/11/35/yoga-6723315_1280.jpg);
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+}
+.item4{
+    grid-row: 2;
+    grid-column:1;
+    background-image: url(https://cdn.pixabay.com/photo/2019/05/27/07/26/mental-health-4232031_1280.jpg);
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+}
+.item5{
+    grid-row: 2;
+    grid-column:2;
+    background-image: url(https://cdn.pixabay.com/photo/2022/09/08/10/59/massage-7440713_1280.jpg);
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+}
+.item6{
+    grid-row: 2;
+    grid-column:3;
+    background-image: url(https://cdn.pixabay.com/photo/2015/03/22/15/26/blog-684748_1280.jpg);
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+}

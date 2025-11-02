@@ -1,0 +1,18 @@
+body{
+    padding: 0%;
+    margin: 0%;
+}
+
+.main{
+    width: 100%;
+    height: 100vh;
+    background-image: url(https://cdn.pixabay.com/photo/2022/07/19/04/24/lifestyle-7331253_1280.jpg);
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+}
+
+p{
+    font-size: 28px;
+    margin: auto;
+}
